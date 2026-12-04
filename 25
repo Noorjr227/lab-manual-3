@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double shares = 750;
+    double pricePerShare = 35.00;
+    double commissionRate = 0.02;
+
+    double stockAmount;
+    double commission;
+    double total;
+
+    stockAmount = shares * pricePerShare;
+    commission = stockAmount * commissionRate;
+    total = stockAmount + commission;
+
+    cout << "Stock amount: $" << stockAmount << endl;
+    cout << "Commission: $" << commission << endl;
+    cout << "Total paid: $" << total << endl;
+
+    return 0;
+}

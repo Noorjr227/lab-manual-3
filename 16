@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double pounds = 10158.0;
+    double tons;
+
+    tons = pounds / 2240.0;
+
+    cout << "Freight weight = " << tons << " tons" << endl;
+
+    return 0;
+}

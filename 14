@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double gallons = 20.0;
+    double townMPG = 23.5;
+    double highwayMPG = 28.9;
+
+    double townDistance = gallons * townMPG;
+    double highwayDistance = gallons * highwayMPG;
+
+    cout << "Town distance: " << townDistance << " miles" << endl;
+    cout << "Highway distance: " << highwayDistance << " miles" << endl;
+
+    return 0;
+}

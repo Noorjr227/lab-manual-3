@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double risePerYear = 1.5;
+
+    double in5Years = risePerYear * 5;
+    double in7Years = risePerYear * 7;
+    double in10Years = risePerYear * 10;
+
+    cout << "In 5 years: " << in5Years << " mm" << endl;
+    cout << "In 7 years: " << in7Years << " mm" << endl;
+    cout << "In 10 years: " << in10Years << " mm" << endl;
+
+    return 0;
+}

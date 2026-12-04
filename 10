@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double height = 5.0;
+    double width;
+
+    width = 1.62 * height;
+
+    cout << "Height = " << height << " cm" << endl;
+    cout << "Width = " << width << " cm" << endl;
+
+    return 0;
+}

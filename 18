@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    double initial = 3.0;
+    double finalAmount = 15.0;
+    double hours = 6.0;
+
+    double totalRain = finalAmount - initial;
+    double averagePerHour = totalRain / hours;
+    double expectedDay = averagePerHour * 24;
+
+    cout << "Total rain: " << totalRain << " liters\n"
+         << "Average per hour: " << averagePerHour << " liters\n"
+         << "Expected in 24 hours: " << expectedDay << " liters"
+         << endl;
+
+    return 0;
+}
